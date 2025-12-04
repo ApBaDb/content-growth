@@ -14,4 +14,4 @@ These skills help creators:
 - Grow faster  
 - Save time  
 - Build stronger communities  
-
+CONTACT discord.gg/TQ77BCEJBP soliddontop@outlook.com
